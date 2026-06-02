@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio d'Arno Fontaine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Arno Fontaine</h1>
+        <p class="subtitle">[Conseiller en économie comportementale spécialisée sur l'impact cognitif de l'IA]</p>
+        <p class="bio">[Conseiller en économie comportementale à l’OCDE, je supervise un groupe de travail à l’intersection entre intelligence artificielle et comportement humain. J'étudie en particulier les effets de l’IA sur la prise de décision, ainsi que sur ses impacts plus larges sur nos capacités cognitives, notre esprit critique et notre créativité. 
+
+Avant de rejoindre l’OCDE, j’ai développé un programme de Sciences Comportementales au sein de l’Agence française de développement (AFD), afin d’intégrer les enseignements de la psychologie et de l’économie comportementale dans les politiques publiques et projets de développement. Précédemment, basé à Jakarta, j’étais chargé des projets de finance durable, et j'ai monté un important projet artistique visant à sensibiliser la ville à son affaissement sous le niveau de la mer. 
+
+Formé à l’économie appliquée et aux sciences politiques, je m'intéresse tout particulièrement à l'apport de la psychologie sociale au sein des politiques publiques, à la formation des systèmes de croyance, des perceptions des citoyens et du rapport à l'information ainsi qu’aux barrières de passage à l’action sur les enjeux climatiques. 
+
+Les opinions exprimées sont strictement personnelles.]</p>
+    </header>
+
+    <main class="projects-grid">
+        <!-- Projet 1 -->
+        <a href="#" class="project-card">
+            <div class="project-image" style="background-color: #ddd;"></div>
+            <div class="project-info">
+                <h3>[Publications]</h3>
+                <p>[Courte description du projet]</p>
+            </div>
+        </a>
+        
+        <!-- Projet 2 -->
+        <a href="#" class="project-card">
+            <div class="project-image" style="background-color: #ddd;"></div>
+            <div class="project-info">
+                <h3>[Projets]</h3>
+                <p>[Courte description du projet]</p>
+            </div>
+        </a>
+    </main>
+
+    <footer>
+        <p>Restons en contact : 
+            <a href="mailto:[arnofontaine1@gmail.com]">Email</a> | 
+            <a href="https://www.linkedin.com/in/arno-fontaine-049a52100/" target="_blank">LinkedIn</a> | 
+            <a href="https://github.com/arnofontaine" target="_blank">GitHub</a>
+        </p>
+    </footer>
+
+</body>
+</html>
